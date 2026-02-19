@@ -1,0 +1,161 @@
+.main {
+    min-height: 100vh;
+}
+
+.heroImage {
+    width: 100%;
+    height: 350px;
+    position: relative;
+}
+
+.heroImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, transparent 0%, var(--background) 100%);
+}
+
+.backBtn {
+    position: absolute;
+    top: 6rem;
+    left: 1rem;
+    z-index: 10;
+}
+
+.infoCard {
+    position: relative;
+    z-index: 5;
+    background: rgba(30, 30, 30, 0.95);
+    backdrop-filter: blur(20px);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+}
+
+.price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--secondary);
+}
+
+.description h3,
+.booking h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+    color: var(--text);
+}
+
+.description p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.dateInput {
+    width: 100%;
+    height: 50px;
+    padding: 0 1rem;
+    border-radius: var(--radius-md);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text);
+    font-size: 1rem;
+    outline: none;
+}
+
+
+.section {
+    margin-top: 2rem;
+}
+
+.section h3 {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.servicesGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 0.75rem;
+}
+
+.serviceItem {
+    padding: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    background: rgba(255, 255, 255, 0.03);
+    font-size: 0.9rem;
+}
+
+.serviceItem.selected {
+    border-color: var(--primary);
+    background: rgba(186, 104, 200, 0.1);
+    box-shadow: 0 0 15px rgba(186, 104, 200, 0.2);
+}
+
+.mediaGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 0.75rem;
+}
+
+.mediaItem {
+    border-radius: 8px;
+    overflow: hidden;
+    height: 120px;
+    background: #000;
+}
+
+.mediaItem img,
+.mediaItem video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.mediaItem audio {
+    width: 100%;
+    height: 40px;
+    margin-top: 40px;
+}
+
+.successMessage {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: rgba(67, 160, 71, 0.1);
+    border: 1px solid #43a047;
+    border-radius: 12px;
+    color: #43a047;
+    margin-top: 1rem;
+}
+
+.paymentBox {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 1.25rem;
+    border-radius: 16px;
+    margin-top: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
